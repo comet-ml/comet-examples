@@ -1,4 +1,4 @@
-### CompareMaxAccuracyOverTime
+### MetricsByStep
 
 The `MetricsByStep` panel is used to compare the value of your metrics at a specific step across all of your experiments using bar charts.
 

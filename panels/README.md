@@ -83,7 +83,33 @@ For more information, see the panel <a href="https://github.com/comet-ml/comet-e
 
 <hr>
 
-### MetricsByStep
+### Experiment Management Agent (Ema)
+
+The `ExperimentManagementAgent` panel, Ema for short, is a chat agent for
+your experiments. Ask it questions in plain language, such as *Which runs
+have the lowest loss?*, *What learning rate did the best run use?* or *Plot
+the loss for these experiments*, and it answers from your Comet data, with
+tables, charts and links to the experiments. It uses the
+[comet-mcp](https://github.com/comet-ml/comet-mcp) tools and any LLM provider
+supported by [LiteLLM](https://docs.litellm.ai/docs/providers): enter the
+model name and your API key in the panel's sidebar.
+
+<table>
+<tr>
+<td>
+<img src="https://raw.githubusercontent.com/comet-ml/comet-examples/refs/heads/master/panels/ExperimentManagementAgent/experiment-management-agent.png"
+     style="max-width: 300px; max-height: 300px;">
+</img>
+</td>
+</tr>
+</table>
+
+
+For more information, see the panel <a href="https://github.com/comet-ml/comet-examples/blob/master/panels/ExperimentManagementAgent/README.md">README.md</a>
+
+<hr>
+
+### CompareMaxAccuracyOverTime
 
 The `MetricsByStep` panel is used to compare the value of your metrics at a specific step across all of your experiments using bar charts.
 
